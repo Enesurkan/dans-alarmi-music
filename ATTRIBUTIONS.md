@@ -1,6 +1,6 @@
 # Third-party music credits
 
-The third-party recordings below are by Kevin MacLeod or Sascha Ende and distributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This permits commercial use, redistribution and adaptation subject to its terms, including attribution and a license link. No endorsement is implied. The audio is unedited; ID3 metadata was updated to carry these notices. The catalog titles also identify the artist and license.
+The full-length recordings below are by Kevin MacLeod or Sascha Ende and distributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This permits commercial use, redistribution and adaptation subject to its terms, including attribution and a license link. No endorsement is implied. The audio in those full-length tracks is unedited; ID3 metadata was updated to carry these notices. The catalog titles also identify the artist and license.
 
 When publishing a video containing these tracks, retain the applicable credit below in the video description or end credits, including the source and license links, and note synchronization/trimming/looping as applicable. Older app builds do not automatically copy audio ID3 credits into video exports; add these credits to the post description.
 
@@ -221,3 +221,9 @@ Licensed under Creative Commons: By Attribution 4.0 License
 https://creativecommons.org/licenses/by/4.0/
 Source: https://ende.app/en/song/13639-summer-action-2026-vol-3
 Audio unchanged; ID3 attribution metadata updated for distribution.
+
+## Dance Alarm wake-up edits
+
+- **Cold Funk (Slipper Disco)** by Kevin MacLeod. Dance Alarm uses the opening excerpt with a short fade at the loop boundary. The audio file includes the credit and the license link. [Source](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100499) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- **Rising Phone Alarm 05 (Last Call)** by SFXMint. The recording repeats three times with adjusted gain. [Source](https://sfxmint.com/sounds/phone-alarm-05) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- **Curtains at Dawn** is an original Dance Alarm composition and synthesized recording.

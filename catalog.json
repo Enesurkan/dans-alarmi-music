@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-11-24T21:00:35+00:00",
+  "revision": "2026-11-28T14:02:32+00:00",
   "tracks": [
     {
       "id": "softbeat",
@@ -1026,6 +1026,99 @@
       "file": "tracks/rooftop-disco-55820f0d427fa052.mp3",
       "bytes": 372402,
       "sha256": "55820f0d427fa0526ce32506eecff32b82de191d048ae085e7933c2bbd58387a"
+    },
+    {
+      "id": "curtains-at-dawn",
+      "title": {
+        "tr": "Perdeler Açılırken",
+        "en": "Curtains at Dawn",
+        "de": "Vorhänge im Morgenlicht",
+        "es": "Al abrir las cortinas",
+        "fr": "Les rideaux s’ouvrent",
+        "pt-BR": "Ao abrir as cortinas",
+        "ja": "朝のカーテン",
+        "ko": "아침 커튼",
+        "it": "Si aprono le tende",
+        "nl": "De gordijnen gaan open",
+        "zh-Hans": "晨光启幕",
+        "zh-Hant": "晨光啟幕",
+        "ar": "مع فتح الستائر",
+        "hi": "सुबह के पर्दे"
+      },
+      "genre": "Melodic Alarms",
+      "bpm": 76,
+      "duration": 25.308,
+      "pro": true,
+      "file": "tracks/curtains-at-dawn-3c8f00a4128b47c8.mp3",
+      "bytes": 506924,
+      "sha256": "3c8f00a4128b47c8ca5a3543e2fd28fb060cbfeae335214cfbede005971ba1a0"
+    },
+    {
+      "id": "cold-funk",
+      "title": {
+        "tr": "Terlik Diskosu · Cold Funk — Kevin MacLeod · CC BY 4.0",
+        "en": "Slipper Disco · Cold Funk — Kevin MacLeod · CC BY 4.0",
+        "de": "Cold Funk — Kevin MacLeod · CC BY 4.0",
+        "es": "Cold Funk — Kevin MacLeod · CC BY 4.0",
+        "fr": "Cold Funk — Kevin MacLeod · CC BY 4.0",
+        "pt-BR": "Cold Funk — Kevin MacLeod · CC BY 4.0",
+        "ja": "Cold Funk — Kevin MacLeod · CC BY 4.0",
+        "ko": "Cold Funk — Kevin MacLeod · CC BY 4.0",
+        "it": "Cold Funk — Kevin MacLeod · CC BY 4.0",
+        "nl": "Cold Funk — Kevin MacLeod · CC BY 4.0",
+        "zh-Hans": "Cold Funk — Kevin MacLeod · CC BY 4.0",
+        "zh-Hant": "Cold Funk — Kevin MacLeod · CC BY 4.0",
+        "ar": "Cold Funk — Kevin MacLeod · CC BY 4.0",
+        "hi": "Cold Funk — Kevin MacLeod · CC BY 4.0"
+      },
+      "genre": "Funk",
+      "bpm": 112,
+      "duration": 34.324898,
+      "pro": false,
+      "file": "tracks/cold-funk-83bbd1d52eb3f827.mp3",
+      "bytes": 825108,
+      "sha256": "83bbd1d52eb3f827aa508424cb6ba69ac76c3ed38f5e96c973d8aa8a24e97ca0",
+      "artist": "Kevin MacLeod",
+      "isrc": "USUAN1100499",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100499",
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": "\"Cold Funk\" by Kevin MacLeod (incompetech.com).\nLicensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/\nSource: https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100499\nDance Alarm edit: opening excerpt with a short fade at the loop boundary."
+    },
+    {
+      "id": "last-call",
+      "title": {
+        "tr": "Son Çağrı",
+        "en": "Last Call",
+        "de": "Letzter Ruf",
+        "es": "Último aviso",
+        "fr": "Dernier appel",
+        "pt-BR": "Última chamada",
+        "ja": "ラストコール",
+        "ko": "마지막 알림",
+        "it": "Ultima chiamata",
+        "nl": "Laatste oproep",
+        "zh-Hans": "最后提醒",
+        "zh-Hant": "最後提醒",
+        "ar": "النداء الأخير",
+        "hi": "आखिरी पुकार"
+      },
+      "genre": "Classic Alarms",
+      "bpm": 59,
+      "duration": 18.207347,
+      "pro": true,
+      "file": "tracks/last-call-35cc82d0524a5158.mp3",
+      "bytes": 364713,
+      "sha256": "35cc82d0524a515897ea26041c0cda8e90298c8e6f216b57fa5e493b7f261935",
+      "artist": "SFXMint",
+      "source": "https://sfxmint.com/sounds/phone-alarm-05",
+      "license": {
+        "id": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "attribution": "Rising Phone Alarm 05 by SFXMint. Repeated, gain adjusted and encoded for Dance Alarm."
     }
   ]
 }
